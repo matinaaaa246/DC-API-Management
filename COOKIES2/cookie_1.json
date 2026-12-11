@@ -1,0 +1,74 @@
+{
+  "cookies": [
+    {
+      "name": "CF_VERIFIED_DEVICE_4eb54fa325561ab777c5fed5c95c5beb2920a64d6188eec18380d1c8f69c1f01",
+      "value": "1780240300",
+      "domain": ".cloudflare.com",
+      "path": "/",
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax",
+      "expires": 1814800336.534
+    },
+    {
+      "name": "CF_VERIFIED_DEVICE_e94c53afa02378d37cb59c7342e0e8f0aea7e080ce9cd819121f1393ab108f50",
+      "value": "1780238199",
+      "domain": ".cloudflare.com",
+      "path": "/",
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax",
+      "expires": 1814798235.338
+    },
+    {
+      "name": "CF_VERIFIED_DEVICE_ea00bc4cebc624f942510938078310e4ea0732aff7a70dd3923b2990ce45fd78",
+      "value": "1780239547",
+      "domain": ".cloudflare.com",
+      "path": "/",
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax",
+      "expires": 1814799583.701
+    },
+    {
+      "name": "ds_cookie_preference",
+      "value": "%257B%2522level%2522%253A%2522all%2522%257D",
+      "domain": ".deepseek.com",
+      "path": "/",
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax",
+      "expires": 1817908517.0
+    },
+    {
+      "name": "ds_session_id",
+      "value": "c3394100bc8e42c6b4f31a455aa66783",
+      "domain": "chat.deepseek.com",
+      "path": "/",
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "smidV2",
+      "value": "20260810180321a912433a221601625c4d1dc4da307329004e5cd7adfac5ac0",
+      "domain": "chat.deepseek.com",
+      "path": "/",
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax",
+      "expires": 1820932401.806
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://chat.deepseek.com",
+      "localStorage": [
+        {
+          "name": "userToken",
+          "value": "{\"value\":\"oA7/RO+OaIMot5H2xf6e0nZ64aXFMuMgU+eiQYSFtgvIpkzBwTx2C3CJOrtkHQos\",\"__version\":\"0\"}"
+        }
+      ]
+    }
+  ]
+}

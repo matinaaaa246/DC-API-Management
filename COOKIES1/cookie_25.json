@@ -1,0 +1,573 @@
+{
+  "cookies": [
+    {
+      "name": "__cf_bm",
+      "value": "zKMD6LaQiw7OZnrtHinHKV9AHYJZdptwx_kFLpdvQf4-1795741724.6759658-1.0.1.1-1MY0olW6AjVxKyCHmNjXMeEG3NXe9H8rjr..c33JR04CrvtFSFSRb9Ud5gVBoKJgRVovwE95wbAiq1og5ean.0GF9xq.eq1E1.imo.4OC2lPSbe7md02AfBlxDdmu5HW",
+      "domain": ".claude.ai",
+      "path": "/",
+      "expires": 1795743524.859,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__ssid",
+      "value": "91d4e747-046c-4d38-a94f-4e682232aea1",
+      "domain": ".claude.ai",
+      "path": "/",
+      "expires": 1822340182.453,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_fbp",
+      "value": "fb.1.1787780100310.78349649815744000",
+      "domain": ".claude.ai",
+      "path": "/",
+      "expires": 1822340171.405,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "activitySessionId",
+      "value": "f5342c86-d878-47a9-bdc0-1e716559b66c",
+      "domain": "claude.ai",
+      "path": "/",
+      "expires": 1795785963.369626,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ajs_anonymous_id",
+      "value": "claudeai.v1.5e0a0f05-af1a-43bc-9940-901dc0ab2c03",
+      "domain": ".claude.ai",
+      "path": "/",
+      "expires": 1827278787.248927,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "anthropic-consent-preferences",
+      "value": "%7B%22analytics%22%3Atrue%2C%22marketing%22%3Atrue%7D",
+      "domain": ".claude.ai",
+      "path": "/",
+      "expires": 1819373223.827,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "anthropic-device-id",
+      "value": "8f5a0de2-ca1e-4e11-96f5-b6fde86ab8e6",
+      "domain": "claude.ai",
+      "path": "/",
+      "expires": 1821662763.369519,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "artifact-app-viewer",
+      "value": "1",
+      "domain": "claude.ai",
+      "path": "/",
+      "expires": 1798334788.076805,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "cf_clearance",
+      "value": "CmfH4R1yaUjTrs1H3hVs8vNJth8pOh5g7vZ8WPIulCIG_qdU1oPE4SHIBSJqu31rrif87jQS2_TdRFUV6ioLdl-3Lodsq2Ag0uyFY_-gv-NbHkfINjV4CkLA77j1Cq1Ctcfq440eQQnDEU5LxkFffnadePJ5y1CQ4FXwc2MxIGUCyRyIdDXzJJm2Tz803_y8EHnoCkZ5v8q0JqYYgWQYB7IYUF98V1zN4vgqpfJG4C8jyZLDCtO5a1kveATdPU5vvoUWpdMa8ebwKgVfFY4a9BcxXgbLBEikh_miMyCkUDx1VW3CrJV-MwgkONxFjrSGbluZB73JKXnM1YtYvF3golvDsQQPwBclwMY9ywax_dXCxQ37HA",
+      "domain": ".claude.ai",
+      "path": "/",
+      "expires": 1826178242.644,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "g_state",
+      "value": "{\"i_l\":0,\"i_ll\":1790008528855,\"i_b\":\"B3G5xBFUD7V2bbV5HAHHLgHWEieyrPZdypD40RVpDaA\",\"i_e\":{\"enable_itp_optimization\":24},\"i_et\":1790008528855,\"i_t\":1790094928592}",
+      "domain": "claude.ai",
+      "path": "/",
+      "expires": 1805560528,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "intercom-device-id-lupk8zyo",
+      "value": "fb02b71a-a6c7-42e0-9c34-eddc74777d3f",
+      "domain": ".claude.ai",
+      "path": "/",
+      "expires": 1813336732,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ion-vk",
+      "value": "1d7f72c5-e6f1-44ad-9623-c2aa4bc2f145",
+      "domain": "claude.ai",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "lastActiveOrg",
+      "value": "905efe4a-a9da-4dde-a17f-77b7d9969305",
+      "domain": ".claude.ai",
+      "path": "/",
+      "expires": 1827278787.78055,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "routingHint",
+      "value": "sk-ant-rh-eyJhbGciOiJFUzI1NiIsImtpZCI6IjdDMXFhT0Z4anVsWlI0RUJzbjZNVHlGRjVnQ1diR2xaTVQ0dkZJa0RRaW8iLCJ0eXAiOiJKV1QifQ.eyJhZ2VfdmVyaWZpZWQiOnRydWUsImF1ZCI6WyJjbGF1ZGUtYWktZnJvbnRlbmQiXSwiZXhwIjoxNzk4MzMzNzI1LCJmbGFncyI6WyJlZGdlX2RlZmF1bHRfcm91dGUiXSwiaGFzX21lbWJlcnNoaXAiOnRydWUsImlhdCI6MTc5NTc0MTcyNSwiaXNfdmVyaWZpZWQiOnRydWUsImlzcyI6ImNsYXVkZS1haS1yb3V0aW5nIiwibmFtZSI6ItmF2KrbjNmGIiwib25ib2FyZGluZ19jb21wbGV0ZSI6dHJ1ZSwicGVuZGluZ19pbnZpdGUiOmZhbHNlLCJwaG9uZV92ZXJpZmllZCI6ZmFsc2UsInN1YiI6IjAzOWJmNTYzLWFhZjktNDg5MS1iZTNkLTNjYmZmMWQyMGJiYyIsInYiOjJ9.6tQzIrsS6OMhNcBqtc7uItB1HRhD8JTZhMuywb1s2hGFeFD-kAt8owMFYDvZZ1Swyq6IoW8DqwFJRMmmmjluYA",
+      "domain": ".claude.ai",
+      "path": "/",
+      "expires": 1798333725.906,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sessionKey",
+      "value": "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",
+      "domain": ".claude.ai",
+      "path": "/",
+      "expires": 1798139325.906,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sessionKeyLC",
+      "value": "1793425371252",
+      "domain": ".claude.ai",
+      "path": "/",
+      "expires": 1798139325.906,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sessionKeyV3",
+      "value": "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",
+      "domain": ".claude.ai",
+      "path": "/",
+      "expires": 1798139325.906,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sessionKeyV3LC",
+      "value": "1794642220873",
+      "domain": ".claude.ai",
+      "path": "/",
+      "expires": 1798139325.906,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "user-sidebar-visible-on-load",
+      "value": "true",
+      "domain": ".claude.ai",
+      "path": "/",
+      "expires": 1827278787.370519,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_cfuvid",
+      "value": "iA69A87kpmxxXbHdbTTR8ALwQBUeXIer7wWmpqz.1wU-1795742763.1510537-1.0.1.1-oSSz9MwXF.1rJUAuGf.F3xtTP_SK7_EG7x4YyNZ0Ax8",
+      "domain": ".claude.ai",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "CH-prefers-color-scheme",
+      "value": "light",
+      "domain": ".claude.ai",
+      "path": "/",
+      "expires": 1827278787.378254,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Host-chat-host",
+      "value": "classic",
+      "domain": "claude.ai",
+      "path": "/",
+      "expires": 1798334787.945743,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_dd_s_v2",
+      "value": "aid=945f62a2-9eea-4341-b76d-edfc75e43273&id=bf93d935-a677-4d6f-bd3e-e9a9ffac78be&created=1795742788025&expire=1795743688025&c=0",
+      "domain": "claude.ai",
+      "path": "/",
+      "expires": 1827278788.025,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "__Host-small-pages",
+      "value": "consent.installed.device.desktop.connector",
+      "domain": "claude.ai",
+      "path": "/",
+      "expires": 1798334790.949213,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Host-start-file",
+      "value": "web",
+      "domain": "claude.ai",
+      "path": "/",
+      "expires": 1798075593.726978,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "cf_clearance",
+      "value": "CtT3f21ABQJrJtP64rmnDYE_Jc9GG0CmEieKWkk_cHognXEVY-emL089dEsOkOs2PnaDfhBWHfECu6TZZMB8pW-OqYVdR9gEHbU5PevIwJpXunqTjBt-zjj8bMBjOl73Iw1NXZ4H8i_fC9-BwEKZL94WK1SYfoq_AzSPUeiZeVdxCsTKmN_0acixMXPSk-D1jLyNddVK-0nST29Pvs_c2HOCzjlAiiJeWU-Dmb7iFPXND6tDc6-6LYjcg5pLtL0B1r2wT76jYGL9Twdsy3Y0DklMUk2QtBgWJs29VkSdqPMgxF7xmb8fHa7Yvb6MatFi3hKReHRXuSF3k2Eq2Qcs_zPrIOK6L6A0DB_ZdTCOrpGzONizJmbwIrUjM8_6DYwy82yMRaxFC0W3vXm_TH2OmxbN7-7IMbdKeXk",
+      "domain": ".claude.ai",
+      "path": "/",
+      "expires": 1827278797.174861,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://claude.ai",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "__cf_bm",
+      "value": "GzE0UALz7k3wu7WUJHWcRSXGGUpP0bVn3KUNFQ6FIP8-1795742796.4842727-1.0.1.1-1gmEJdJcHunGvAPNO8GKw7kiTahnB7D0Ha41xyJly7D0BaWtyjNd14xTdXuNrswZF4RZPDsPJ9OaleC3CMgNApVBtVAXXdxf4xMm5FDvGLeDkayfumF7hcIhK_3Ig3U5",
+      "domain": ".claude.ai",
+      "path": "/",
+      "expires": 1795744597.205027,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://claude.ai",
+      "_crHasCrossSiteAncestor": false
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://claude.ai",
+      "localStorage": [
+        {
+          "name": "spa:cai_drifting_pretzel:armed",
+          "value": "1"
+        },
+        {
+          "name": "composer-notices-next-read.account:039bf563-aaf9-4891-be3d-3cbff1d20bbc:905efe4a-a9da-4dde-a17f-77b7d9969305",
+          "value": "1795829190449"
+        },
+        {
+          "name": "frame-pinned-valve:905efe4a-a9da-4dde-a17f-77b7d9969305:039bf563-aaf9-4891-be3d-3cbff1d20bbc",
+          "value": "1795742787755"
+        },
+        {
+          "name": "app-switcher-gate-latch",
+          "value": "905efe4a-a9da-4dde-a17f-77b7d9969305:1"
+        },
+        {
+          "name": "persisted.ccd-session-presets.039bf563-aaf9-4891-be3d-3cbff1d20bbc",
+          "value": "{\"state\":{\"presets\":[],\"builtIns\":{},\"seededFromDraft\":false,\"placeDefaults\":{},\"fileMirrored\":false,\"seededFromHistory\":0,\"startedFrom\":[],\"startedPlaces\":[],\"autoStartedAt\":{}},\"version\":4}"
+        },
+        {
+          "name": "chat-draft-organization",
+          "value": "{\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\":{\"org\":\"905efe4a-a9da-4dde-a17f-77b7d9969305\",\"at\":1795742787738}}"
+        },
+        {
+          "name": "antalytics_queue_v1",
+          "value": "[{\"eventName\":\"chorus.conversation_created\",\"eventId\":\"496eea51-8832-4d98-af68-486c383dbbab\",\"eventTimestamp\":\"2026-11-27T01:26:28.702Z\",\"accountUuid\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\",\"organizationUuid\":\"905efe4a-a9da-4dde-a17f-77b7d9969305\",\"properties\":{\"account_uuid\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\",\"organization_uuid\":\"905efe4a-a9da-4dde-a17f-77b7d9969305\",\"billing_type\":null,\"surface\":\"claude-ai\",\"version\":1,\"conversation_uuid\":\"7bc4c053-ad08-42f3-9368-f2e6eccf5a70\",\"source\":\"chorus_new\",\"has_project\":false,\"client_platform\":\"web_claude_ai\",\"_dual_fire\":false,\"anonymous_id\":\"claudeai.v1.5e0a0f05-af1a-43bc-9940-901dc0ab2c03\",\"service_name\":\"claude_ai\",\"path\":\"/chat/$uuid\"}},{\"eventName\":\"page_viewed\",\"eventId\":\"d99dbd01-1aa1-437f-a5d4-fdfb79991b3f\",\"eventTimestamp\":\"2026-11-27T01:26:28.991Z\",\"accountUuid\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\",\"organizationUuid\":\"905efe4a-a9da-4dde-a17f-77b7d9969305\",\"properties\":{\"account_uuid\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\",\"organization_uuid\":\"905efe4a-a9da-4dde-a17f-77b7d9969305\",\"billing_type\":null,\"surface\":\"claude-ai\",\"document_navigation_type\":\"navigate\",\"display_mode\":\"none\",\"_dual_fire\":false,\"url\":\"https://claude.ai/chat/$uuid\",\"path\":\"/chat/$uuid\",\"page_name\":\"/chat/$uuid\",\"anonymous_id\":\"claudeai.v1.5e0a0f05-af1a-43bc-9940-901dc0ab2c03\",\"service_name\":\"claude_ai\",\"canonical_path\":\"/chat/*\",\"canonical_url\":\"https://claude.ai/chat/*\"}},{\"eventName\":\"claudeai.mcp.bootstrap_stream.completed\",\"eventId\":\"7247a9fc-c64e-47e2-9df9-9cfcb3c431a0\",\"eventTimestamp\":\"2026-11-27T01:26:29.086Z\",\"accountUuid\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\",\"organizationUuid\":\"905efe4a-a9da-4dde-a17f-77b7d9969305\",\"properties\":{\"account_uuid\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\",\"organization_uuid\":\"905efe4a-a9da-4dde-a17f-77b7d9969305\",\"billing_type\":null,\"surface\":\"claude-ai\",\"plugins_unified_ui_served\":true,\"frame_mode\":\"cowork\",\"version\":2,\"duration_ms\":1337,\"ttfb_ms\":1265,\"outcome\":\"completed\",\"error_retries\":0,\"server_count\":2,\"connected_count\":2,\"disconnected_count\":0,\"auth_not_required_count\":0,\"auth_authenticated_count\":2,\"auth_auth_required_count\":0,\"auth_token_invalid_count\":0,\"auth_refresh_failed_count\":0,\"auth_error_codes\":\"\",\"deleted_servers_pruned_count\":0,\"trigger\":\"initial\",\"_dual_fire\":false,\"anonymous_id\":\"claudeai.v1.5e0a0f05-af1a-43bc-9940-901dc0ab2c03\",\"service_name\":\"claude_ai\",\"path\":\"/chat/$uuid\"}},{\"eventName\":\"claudeai.upgrade_pill_header.shown\",\"eventId\":\"ef2bcd2f-e51c-4b4c-a626-23c1b31f73f9\",\"eventTimestamp\":\"2026-11-27T01:26:30.600Z\",\"accountUuid\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\",\"organizationUuid\":\"905efe4a-a9da-4dde-a17f-77b7d9969305\",\"properties\":{\"account_uuid\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\",\"organization_uuid\":\"905efe4a-a9da-4dde-a17f-77b7d9969305\",\"billing_type\":null,\"surface\":\"conversation_pill_header\",\"version\":4,\"reappeared\":false,\"dismiss_count\":0,\"client_platform\":\"web_claude_ai\",\"limit_candidate\":false,\"pill_variant\":\"upgrade\",\"pill_look\":\"control\",\"benefit_moment\":null,\"look_decided_late\":false,\"_dual_fire\":false,\"anonymous_id\":\"claudeai.v1.5e0a0f05-af1a-43bc-9940-901dc0ab2c03\",\"service_name\":\"claude_ai\",\"path\":\"/chat/$uuid\"}},{\"eventName\":\"claudeai.cai_flickering_frost.shown\",\"eventId\":\"af968d92-63c6-4d91-b914-8776af27c5b9\",\"eventTimestamp\":\"2026-11-27T01:26:33.752Z\",\"accountUuid\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\",\"organizationUuid\":\"905efe4a-a9da-4dde-a17f-77b7d9969305\",\"properties\":{\"account_uuid\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\",\"organization_uuid\":\"905efe4a-a9da-4dde-a17f-77b7d9969305\",\"billing_type\":null,\"surface\":\"claude-ai\",\"version\":1,\"kind\":\"browser\",\"placement\":\"chat\",\"_dual_fire\":false,\"anonymous_id\":\"claudeai.v1.5e0a0f05-af1a-43bc-9940-901dc0ab2c03\",\"service_name\":\"claude_ai\",\"path\":\"/chat/$uuid\"}},{\"eventName\":\"claudeai.message.perceived_ttft\",\"eventId\":\"7158a16c-a47c-4a60-933f-fbc10311a1c8\",\"eventTimestamp\":\"2026-11-27T01:26:35.515Z\",\"accountUuid\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\",\"organizationUuid\":\"905efe4a-a9da-4dde-a17f-77b7d9969305\",\"properties\":{\"account_uuid\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\",\"organization_uuid\":\"905efe4a-a9da-4dde-a17f-77b7d9969305\",\"billing_type\":null,\"surface\":\"claude-ai\",\"version\":25,\"request_body_chars\":13438,\"request_body_bytes\":13468,\"request_body_wire_bytes\":13568,\"request_content_encoding\":\"identity\",\"request_gzip_enabled\":true,\"request_gzip_status\":\"loading\",\"request_gzip_min_bytes\":8192,\"request_gzip_max_bytes\":4194304,\"request_gzip_worker_min_bytes\":1048576,\"request_gzip_level\":6,\"perceived_ttft_ms\":6892,\"pre_fetch_time_ms\":482,\"response_open_ms\":6228,\"first_content_ms\":143,\"fetch_to_first_byte_ms\":6371,\"post_fetch_ttft_ms\":40,\"client_ttft_ms\":522,\"network_attempt_count\":1,\"time_in_background_ms\":0,\"conversation_uuid\":\"7bc4c053-ad08-42f3-9368-f2e6eccf5a70\",\"message_length\":2,\"message_index\":0,\"is_new_conversation\":true,\"is_retry\":false,\"is_incognito\":false,\"is_yukon_gold\":false,\"document_attachment_count\":0,\"image_attachment_count\":0,\"mm_document_count\":0,\"thinking_mode\":\"disabled\",\"research_mode\":\"disabled\",\"tool_count\":0,\"enabled_web_search\":true,\"used_inline_conversation_create\":true,\"was_queued\":false,\"held_by_host\":false,\"held_before_hydration\":false,\"chat_backend\":\"c1\",\"first_content_type\":\"text\",\"model\":\"claude-sonnet-5-5\",\"human_message_uuid\":\"01a21a9c-6c1d-721c-a5f1-6046805dbdff\",\"assistant_message_uuid\":\"01a21a9c-6c1d-721c-a5f1-7046805dbdff\",\"_dual_fire\":false,\"anonymous_id\":\"claudeai.v1.5e0a0f05-af1a-43bc-9940-901dc0ab2c03\",\"service_name\":\"claude_ai\",\"path\":\"/chat/$uuid\"}},{\"eventName\":\"claudeai.message.first_text\",\"eventId\":\"37db8262-66e4-4521-a0e8-d7262c2e1324\",\"eventTimestamp\":\"2026-11-27T01:26:35.516Z\",\"accountUuid\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\",\"organizationUuid\":\"905efe4a-a9da-4dde-a17f-77b7d9969305\",\"properties\":{\"account_uuid\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\",\"organization_uuid\":\"905efe4a-a9da-4dde-a17f-77b7d9969305\",\"billing_type\":null,\"surface\":\"claude-ai\",\"version\":7,\"ttfvt_first_text_paint_ms\":6893,\"first_text_wait_end\":\"painted\",\"first_text_path\":\"direct\",\"tool_calls_before_first_text\":0,\"visibility_state\":\"visible\",\"first_answer_block_shape\":\"text\",\"time_in_background_ms\":0,\"start_to_emit_ms\":6894,\"was_queued\":false,\"held_by_host\":false,\"held_before_hydration\":false,\"chat_backend\":\"c1\",\"conversation_uuid\":\"7bc4c053-ad08-42f3-9368-f2e6eccf5a70\",\"message_index\":0,\"is_new_conversation\":true,\"is_retry\":false,\"is_incognito\":false,\"model\":\"claude-sonnet-5-5\",\"human_message_uuid\":\"01a21a9c-6c1d-721c-a5f1-6046805dbdff\",\"assistant_message_uuid\":\"01a21a9c-6c1d-721c-a5f1-7046805dbdff\",\"_dual_fire\":false,\"anonymous_id\":\"claudeai.v1.5e0a0f05-af1a-43bc-9940-901dc0ab2c03\",\"service_name\":\"claude_ai\",\"path\":\"/chat/$uuid\"}},{\"eventName\":\"claudeai.message.perceived_ttlt\",\"eventId\":\"a86f7ef2-ec3c-4569-8ba0-833b2f148850\",\"eventTimestamp\":\"2026-11-27T01:26:35.684Z\",\"accountUuid\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\",\"organizationUuid\":\"905efe4a-a9da-4dde-a17f-77b7d9969305\",\"properties\":{\"account_uuid\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\",\"organization_uuid\":\"905efe4a-a9da-4dde-a17f-77b7d9969305\",\"billing_type\":null,\"surface\":\"claude-ai\",\"version\":6,\"perceived_ttlt_ms\":7053,\"reply_complete_ms\":6954,\"ttft_ms\":6852,\"time_in_background_ms\":0,\"navigated_away\":false,\"visibility_state\":\"visible\",\"stop_reason\":\"end_turn\",\"content_block_count\":1,\"reply_text_chars\":29,\"was_queued\":false,\"held_by_host\":false,\"held_before_hydration\":false,\"conversation_uuid\":\"7bc4c053-ad08-42f3-9368-f2e6eccf5a70\",\"message_index\":0,\"message_length\":2,\"is_new_conversation\":true,\"is_retry\":false,\"is_incognito\":false,\"thinking_mode\":\"disabled\",\"research_mode\":\"disabled\",\"tool_count\":0,\"enabled_web_search\":true,\"model\":\"claude-sonnet-5-5\",\"human_message_uuid\":\"01a21a9c-6c1d-721c-a5f1-6046805dbdff\",\"assistant_message_uuid\":\"01a21a9c-6c1d-721c-a5f1-7046805dbdff\",\"chat_backend\":\"c1\",\"_dual_fire\":false,\"anonymous_id\":\"claudeai.v1.5e0a0f05-af1a-43bc-9940-901dc0ab2c03\",\"service_name\":\"claude_ai\",\"path\":\"/chat/$uuid\"}}]"
+        },
+        {
+          "name": "spa:cai_peaceful_lake",
+          "value": "0"
+        },
+        {
+          "name": "opus-decode-supported-check",
+          "value": "a6658089"
+        },
+        {
+          "name": "spa:kept-catalog",
+          "value": "control"
+        },
+        {
+          "name": "claudeai.ochre_heron_tide.905efe4a-a9da-4dde-a17f-77b7d9969305",
+          "value": "{\"resetsAt\":1795760400,\"utilization\":0.02,\"prevUtilization\":null,\"observedAt\":1795742795.664,\"atWall\":false,\"fired\":[],\"shown\":false,\"shownCowork\":false}"
+        },
+        {
+          "name": "static-composer-greeting-data-v2",
+          "value": "{\"accountUuid\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\",\"sessionMarker\":\"1793425371252\",\"locale\":\"en-US\",\"entries\":[{\"surface\":\"chat\",\"locale\":\"en-US\",\"days\":[{\"day\":\"sun\",\"slots\":[{\"until\":5,\"text\":\"Hello, night owl\"},{\"until\":9,\"text\":\"What’s cooking, متین?\"},{\"until\":12,\"text\":\"Happy Sunday, متین\"},{\"until\":18,\"text\":\"Let’s noodle\"},{\"until\":22,\"text\":\"Good evening, متین\"},{\"until\":24,\"text\":\"Hello, night owl\"}]},{\"day\":\"mon\",\"slots\":[{\"until\":5,\"text\":\"Up late, متین?\"},{\"until\":9,\"text\":\"Welcome, متین\"},{\"until\":12,\"text\":\"Happy Monday, متین\"},{\"until\":18,\"text\":\"Good afternoon, متین\"},{\"until\":22,\"text\":\"Evening thoughts\"},{\"until\":24,\"text\":\"Up late, متین?\"}]},{\"day\":\"tue\",\"slots\":[{\"until\":5,\"text\":\"Hello, night owl\"},{\"until\":9,\"text\":\"Welcome, متین\"},{\"until\":12,\"text\":\"What’s cooking, متین?\"},{\"until\":18,\"text\":\"Let’s noodle\"},{\"until\":22,\"text\":\"Good evening, متین\"},{\"until\":24,\"text\":\"Hello, night owl\"}]},{\"day\":\"wed\",\"slots\":[{\"until\":5,\"text\":\"Up late, متین?\"},{\"until\":12,\"text\":\"What are we thinking about, متین?\"},{\"until\":18,\"text\":\"Good afternoon, متین\"},{\"until\":22,\"text\":\"Evening thoughts\"},{\"until\":24,\"text\":\"Up late, متین?\"}]},{\"day\":\"thu\",\"slots\":[{\"until\":5,\"text\":\"What shall we think through?\"},{\"until\":9,\"text\":\"Good morning, متین\"},{\"until\":12,\"text\":\"Happy Thursday, متین\"},{\"until\":18,\"text\":\"Good afternoon, متین\"},{\"until\":22,\"text\":\"Evening thoughts\"},{\"until\":24,\"text\":\"What shall we think through?\"}]},{\"day\":\"sat\",\"slots\":[{\"until\":5,\"text\":\"It’s a late-night jam session.\"},{\"until\":9,\"text\":\"Coffee and Claude time?\"},{\"until\":12,\"text\":\"Welcome to the weekend, متین\"},{\"until\":18,\"text\":\"Afternoon, متین\"},{\"until\":22,\"text\":\"Evening, how are things?\"},{\"until\":24,\"text\":\"It’s a late-night jam session.\"}]}],\"default_slots\":[{\"until\":5,\"text\":\"Up late, متین?\"},{\"until\":9,\"text\":\"Good morning, متین\"},{\"until\":12,\"text\":\"Welcome, متین\"},{\"until\":18,\"text\":\"Back at it, متین\"},{\"until\":22,\"text\":\"Evening, متین\"},{\"until\":24,\"text\":\"Up late, متین?\"}]},{\"surface\":\"chat_hello\",\"locale\":\"en-US\",\"days\":[{\"day\":\"sun\",\"slots\":[{\"until\":5,\"text\":\"Hello, night owl\"},{\"until\":9,\"text\":\"Hey, early bird\"},{\"until\":12,\"text\":\"Welcome, متین\"},{\"until\":18,\"text\":\"Back at it, متین\"},{\"until\":22,\"text\":\"Good evening, متین\"},{\"until\":24,\"text\":\"Hello, night owl\"}]},{\"day\":\"mon\",\"slots\":[{\"until\":5,\"text\":\"Hey, متین!\"},{\"until\":9,\"text\":\"Happy Monday, متین\"},{\"until\":12,\"text\":\"New week, متین\"},{\"until\":18,\"text\":\"Good afternoon, متین\"},{\"until\":22,\"text\":\"Evening, متین\"},{\"until\":24,\"text\":\"Hey, متین!\"}]},{\"day\":\"tue\",\"slots\":[{\"until\":5,\"text\":\"Hello, night owl\"},{\"until\":9,\"text\":\"Hey, early bird\"},{\"until\":12,\"text\":\"Welcome, متین\"},{\"until\":18,\"text\":\"Good afternoon, متین\"},{\"until\":22,\"text\":\"Good evening, متین\"},{\"until\":24,\"text\":\"Hello, night owl\"}]},{\"day\":\"wed\",\"slots\":[{\"until\":5,\"text\":\"Hey, متین!\"},{\"until\":12,\"text\":\"Hey there, متین\"},{\"until\":18,\"text\":\"Afternoon, متین\"},{\"until\":22,\"text\":\"Evening, متین\"},{\"until\":24,\"text\":\"Hey, متین!\"}]},{\"day\":\"thu\",\"slots\":[{\"until\":5,\"text\":\"Hey, متین!\"},{\"until\":9,\"text\":\"Welcome, متین\"},{\"until\":12,\"text\":\"Hey there, متین\"},{\"until\":18,\"text\":\"Good afternoon, متین\"},{\"until\":22,\"text\":\"Evening, متین\"},{\"until\":24,\"text\":\"Hey, متین!\"}]},{\"day\":\"fri\",\"slots\":[{\"until\":5,\"text\":\"Hello, night owl\"},{\"until\":9,\"text\":\"Hey there, متین\"},{\"until\":12,\"text\":\"Happy Friday, متین\"},{\"until\":18,\"text\":\"Back at it, متین\"},{\"until\":22,\"text\":\"Good evening, متین\"},{\"until\":24,\"text\":\"Hello, night owl\"}]},{\"day\":\"sat\",\"slots\":[{\"until\":5,\"text\":\"Hey, متین!\"},{\"until\":12,\"text\":\"Happy Saturday, متین\"},{\"until\":18,\"text\":\"Good afternoon, متین\"},{\"until\":22,\"text\":\"Evening, متین\"},{\"until\":24,\"text\":\"Hey, متین!\"}]}],\"default_slots\":[{\"until\":5,\"text\":\"Hello, night owl\"},{\"until\":9,\"text\":\"Good morning, متین\"},{\"until\":12,\"text\":\"Hey there, متین\"},{\"until\":18,\"text\":\"Back at it, متین\"},{\"until\":22,\"text\":\"Good evening, متین\"},{\"until\":24,\"text\":\"Hello, night owl\"}]},{\"surface\":\"chat_project_question\",\"locale\":\"en-US\",\"default_slots\":[{\"until\":24,\"text\":\"What’s next for {project}?\"}]},{\"surface\":\"chat_question\",\"locale\":\"en-US\",\"days\":[{\"day\":\"sun\",\"slots\":[{\"until\":5,\"text\":\"What’s on your mind tonight?\"},{\"until\":12,\"text\":\"Where should we start?\"},{\"until\":18,\"text\":\"What are we working on?\"},{\"until\":22,\"text\":\"What shall we think through?\"},{\"until\":24,\"text\":\"What’s on your mind tonight?\"}]},{\"day\":\"mon\",\"slots\":[{\"until\":5,\"text\":\"What shall we think through?\"},{\"until\":12,\"text\":\"What are we working on?\"},{\"until\":18,\"text\":\"What’s on your mind?\"},{\"until\":22,\"text\":\"Ready when you are\"},{\"until\":24,\"text\":\"What shall we think through?\"}]},{\"day\":\"tue\",\"slots\":[{\"until\":5,\"text\":\"What shall we think through?\"},{\"until\":18,\"text\":\"What are we working on?\"},{\"until\":24,\"text\":\"What shall we think through?\"}]},{\"day\":\"wed\",\"slots\":[{\"until\":5,\"text\":\"It’s a late-night jam session.\"},{\"until\":12,\"text\":\"Where should we start?\"},{\"until\":18,\"text\":\"What’s on your mind?\"},{\"until\":22,\"text\":\"Ready when you are\"},{\"until\":24,\"text\":\"It’s a late-night jam session.\"}]},{\"day\":\"thu\",\"slots\":[{\"until\":5,\"text\":\"What shall we think through?\"},{\"until\":12,\"text\":\"What are we working on?\"},{\"until\":18,\"text\":\"What’s on your mind?\"},{\"until\":22,\"text\":\"Ready when you are\"},{\"until\":24,\"text\":\"What shall we think through?\"}]},{\"day\":\"fri\",\"slots\":[{\"until\":5,\"text\":\"What’s on your mind tonight?\"},{\"until\":12,\"text\":\"What’s cooking?\"},{\"until\":18,\"text\":\"Let’s noodle\"},{\"until\":24,\"text\":\"What’s on your mind tonight?\"}]},{\"day\":\"sat\",\"slots\":[{\"until\":5,\"text\":\"What shall we think through?\"},{\"until\":12,\"text\":\"What are we working on?\"},{\"until\":18,\"text\":\"How can I help you today?\"},{\"until\":22,\"text\":\"What can I help with?\"},{\"until\":24,\"text\":\"What shall we think through?\"}]}],\"default_slots\":[{\"until\":5,\"text\":\"What’s on your mind tonight?\"},{\"until\":12,\"text\":\"Where should we start?\"},{\"until\":18,\"text\":\"Let’s noodle\"},{\"until\":24,\"text\":\"What’s on your mind tonight?\"}]},{\"surface\":\"code\",\"locale\":\"en-US\",\"days\":[{\"day\":\"sun\",\"slots\":[{\"until\":12,\"text\":\"What are we building?\"},{\"until\":18,\"text\":\"What needs fixing?\"},{\"until\":24,\"text\":\"What are we building?\"}]},{\"day\":\"mon\",\"slots\":[{\"until\":12,\"text\":\"Ready when you are\"},{\"until\":18,\"text\":\"What are we building?\"},{\"until\":24,\"text\":\"Ready when you are\"}]},{\"day\":\"tue\",\"slots\":[{\"until\":12,\"text\":\"What are we building?\"},{\"until\":18,\"text\":\"What needs fixing?\"},{\"until\":24,\"text\":\"What are we building?\"}]},{\"day\":\"wed\",\"slots\":[{\"until\":12,\"text\":\"Ready when you are\"},{\"until\":18,\"text\":\"What are we building?\"},{\"until\":24,\"text\":\"Ready when you are\"}]},{\"day\":\"thu\",\"slots\":[{\"until\":5,\"text\":\"Hello, متین\"},{\"until\":12,\"text\":\"Fresh branch\"},{\"until\":22,\"text\":\"Clean slate\"},{\"until\":24,\"text\":\"Hello, متین\"}]},{\"day\":\"sat\",\"slots\":[{\"until\":12,\"text\":\"Back at it, متین\"},{\"until\":18,\"text\":\"Afternoon, متین\"},{\"until\":24,\"text\":\"Back at it, متین\"}]}],\"default_slots\":[{\"until\":12,\"text\":\"Clean slate\"},{\"until\":18,\"text\":\"Back at it, متین\"},{\"until\":22,\"text\":\"Beep boop time?\"},{\"until\":24,\"text\":\"Clean slate\"}]}]}"
+        },
+        {
+          "name": "spa:cai_zany_breeze",
+          "value": "run"
+        },
+        {
+          "name": "composer-model-selector-width",
+          "value": "{\"default|no-chevron|regular\":142.88}"
+        },
+        {
+          "name": "dframe-code-project-choice-ids",
+          "value": "[]"
+        },
+        {
+          "name": "dframe-home-pinned-project-ids",
+          "value": "[]"
+        },
+        {
+          "name": "conversation-store:unsaved:7bc4c053-ad08-42f3-9368-f2e6eccf5a70",
+          "value": "streaming:1795742795586:01a21a9c-6c1d-721c-a5f1-7046805dbdff"
+        },
+        {
+          "name": "rq-cache-confirmed-account",
+          "value": "039bf563-aaf9-4891-be3d-3cbff1d20bbc"
+        },
+        {
+          "name": "spa:rqCacheRetention",
+          "value": "{\"treeDays\":7,\"conversationStore\":{\"days\":14,\"max\":30,\"products\":[\"chat\",\"hub\",\"cowork\",\"code\"]},\"firstScreenDays\":7}"
+        },
+        {
+          "name": "spa:codeOnboardingNonRavenOrg",
+          "value": "905efe4a-a9da-4dde-a17f-77b7d9969305"
+        },
+        {
+          "name": "LSS-customStyles:chatFontSynced",
+          "value": "{\"value\":true,\"tabId\":\"\",\"timestamp\":1795742787772}"
+        },
+        {
+          "name": "rq-cache-confirmed-account-session",
+          "value": "{\"account\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\",\"marker\":\"1793425371252\"}"
+        },
+        {
+          "name": "spa:cai_cheerful_prism",
+          "value": "1"
+        },
+        {
+          "name": "spa:recentsTaskSeats",
+          "value": "039bf563-aaf9-4891-be3d-3cbff1d20bbc/905efe4a-a9da-4dde-a17f-77b7d9969305   "
+        },
+        {
+          "name": "template-row-extras",
+          "value": "0"
+        },
+        {
+          "name": "spa:any_click",
+          "value": "0"
+        },
+        {
+          "name": "korea-disclosure-paint-latch",
+          "value": "0"
+        },
+        {
+          "name": "antalytics_anonymous_id",
+          "value": "claudeai.v1.5e0a0f05-af1a-43bc-9940-901dc0ab2c03"
+        },
+        {
+          "name": "spa:cai_effervescent_quasar",
+          "value": "0"
+        },
+        {
+          "name": "spa:sidebarNoCodePlan",
+          "value": "905efe4a-a9da-4dde-a17f-77b7d9969305"
+        },
+        {
+          "name": "dframe-code-pinned-project-ids",
+          "value": "[]"
+        },
+        {
+          "name": "spa:kept-build-disk-until",
+          "value": "1795829187385"
+        },
+        {
+          "name": "default-model",
+          "value": "claude-sonnet-5-5"
+        },
+        {
+          "name": "app-switcher-wordmark-latch",
+          "value": "1"
+        },
+        {
+          "name": "dframe-unpinned-epitaxy-project-ids",
+          "value": "[]"
+        },
+        {
+          "name": "react-query-cache:apart-swept",
+          "value": "1795742790058.0.9328351827039085"
+        },
+        {
+          "name": "claudeai.lastChatHost.v1",
+          "value": "classic"
+        },
+        {
+          "name": "spa:cai_splendid_nest",
+          "value": "1"
+        },
+        {
+          "name": "claude-ai:typed-turns:v2",
+          "value": "[\"7bc4c053-ad08-42f3-9368-f2e6eccf5a70:8f434346648f6b96df89dda901c5176b\"]"
+        },
+        {
+          "name": "persisted.cowork-read-state.039bf563-aaf9-4891-be3d-3cbff1d20bbc",
+          "value": "{\"sessions\":{},\"initializedAt\":1795742787740}"
+        },
+        {
+          "name": "claudeai.mcpBootstrapSnapshot.v1",
+          "value": "{\"version\":1,\"orgUuid\":\"905efe4a-a9da-4dde-a17f-77b7d9969305\",\"accountUuid\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\",\"savedAt\":1795742789085,\"servers\":[{\"uuid\":\"1a59c906-04da-521d-bda7-7f71b9f9e01c\",\"name\":\"Claude Docs\",\"url\":\"https://api.anthropic.com/v1/pages/mcp\",\"cai_flags\":[\"hide_from_connectors_list\"]},{\"uuid\":\"6f616b42-0ed8-571e-823f-ee4aca6b7ce9\",\"name\":\"visualize\",\"url\":\"https://sandbox.claudemcpcontent.com/imagine_mcp\",\"cai_flags\":[\"auto_accept_permissions\",\"hide_tool_chrome_in_chat\",\"hide_from_connectors_list\"]}],\"toolsByServer\":{\"1a59c906-04da-521d-bda7-7f71b9f9e01c\":[{\"name\":\"batch\",\"description\":\"Create a doc, or apply several operations to one doc atomically.\",\"annotations\":{\"title\":\"Make doc changes (batch)\",\"readOnlyHint\":false,\"destructiveHint\":false},\"inputSchema\":{\"type\":\"object\",\"properties\":{\"batch\":{\"type\":\"array\"},\"container\":{\"type\":\"object\",\"properties\":{\"kind\":{\"type\":\"string\"},\"id\":{\"type\":\"string\"},\"create\":{\"type\":\"object\"}},\"required\":[\"kind\"]},\"verbose\":{\"type\":\"boolean\"},\"opId\":{\"type\":\"string\"}}},\"displayName\":\"Make doc changes (batch)\",\"enabledKey\":\"1a59c906-04da-521d-bda7-7f71b9f9e01c:batch\",\"orgMaxPermission\":null,\"rbacMaxPermission\":null,\"effectiveMaxPermission\":null,\"defaultUserPermission\":\"allow\",\"_meta\":{\"anthropic/alwaysLoad\":true},\"alwaysApprovedKey\":\"1a59c906-04da-521d-bda7-7f71b9f9e01c:batch-52d54a71e3df5f5f38c10cd09db8c486\"},{\"name\":\"create\",\"description\":\"Create one object in a doc: a tab, its contents, a comment, an upload record.\",\"annotations\":{\"title\":\"Create doc, tab, or comment\",\"readOnlyHint\":false,\"destructiveHint\":false},\"inputSchema\":{\"type\":\"object\",\"properties\":{\"object\":{\"type\":\"string\",\"enum\":[\"file\",\"node\",\"utterance\",\"enum\",\"blob\"]},\"engine\":{\"type\":\"string\"},\"payload\":{\"anyOf\":[{\"type\":\"object\"},{\"type\":\"string\"}]},\"container\":{\"type\":\"object\",\"properties\":{\"kind\":{\"type\":\"string\"},\"id\":{\"type\":\"string\"},\"version\":{\"type\":\"string\"}},\"required\":[\"kind\",\"id\"]},\"verbose\":{\"type\":\"boolean\"},\"opId\":{\"type\":\"string\"},\"artifact\":{\"type\":\"string\"}},\"required\":[\"object\",\"payload\"]},\"displayName\":\"Create doc, tab, or comment\",\"enabledKey\":\"1a59c906-04da-521d-bda7-7f71b9f9e01c:create\",\"orgMaxPermission\":null,\"rbacMaxPermission\":null,\"effectiveMaxPermission\":null,\"defaultUserPermission\":\"allow\",\"alwaysApprovedKey\":\"1a59c906-04da-521d-bda7-7f71b9f9e01c:create-842dd3baa041e9d266ffca21a85d10fb\"},{\"name\":\"delete\",\"description\":\"Delete a tab, a comment, or a whole doc (restorable, unlike the app's Delete). A doc keeps at least one tab (deleting its last refuses `last_tab`): to start over, rewrite that tab's contents with `update`, never delete and recreate the tab. Delete a whole doc only when the user has asked to delete that doc.\",\"annotations\":{\"title\":\"Delete all or part of a document\",\"readOnlyHint\":false,\"destructiveHint\":true},\"inputSchema\":{\"type\":\"object\",\"properties\":{\"ref\":{\"type\":\"object\",\"properties\":{\"object\":{\"type\":\"string\",\"enum\":[\"project\",\"file\",\"node\",\"utterance\"]},\"id\":{\"type\":\"string\"}},\"required\":[\"object\",\"id\"]},\"engine\":{\"type\":\"string\"},\"container\":{\"type\":\"object\",\"properties\":{\"kind\":{\"type\":\"string\"},\"id\":{\"type\":\"string\"},\"version\":{\"type\":\"string\"}},\"required\":[\"kind\",\"id\"]},\"payload\":{\"anyOf\":[{\"type\":\"object\"},{\"type\":\"string\"}]},\"verbose\":{\"type\":\"boolean\"},\"opId\":{\"type\":\"string\"}},\"required\":[\"ref\"]},\"displayName\":\"Delete all or part of a document\",\"enabledKey\":\"1a59c906-04da-521d-bda7-7f71b9f9e01c:delete\",\"orgMaxPermission\":null,\"rbacMaxPermission\":null,\"effectiveMaxPermission\":null,\"defaultUserPermission\":\"ask\",\"alwaysApprovedKey\":\"1a59c906-04da-521d-bda7-7f71b9f9e01c:delete-37eaa8b8adbc23d54d8ad06643da6689\"},{\"name\":\"export\",\"description\":\"Export one tab inline as base64: pdf, docx, html, text, markdown or notion (Notion-flavored markdown, what notion-create-pages takes). To just keep the file in the doc's files, create a blob {from: {object: \\\"file\\\", id}, format} instead (no large result).\",\"annotations\":{\"readOnlyHint\":true},\"inputSchema\":{\"type\":\"object\",\"properties\":{\"container\":{\"type\":\"object\",\"properties\":{\"kind\":{\"type\":\"string\"},\"id\":{\"type\":\"string\"},\"version\":{\"type\":\"string\"}},\"required\":[\"kind\",\"id\"]},\"file\":{\"type\":\"string\"},\"format\":{\"type\":\"string\",\"enum\":[\"markdown\",\"text\",\"html\",\"docx\",\"pdf\",\"notion\"]},\"paper\":{\"type\":\"string\",\"enum\":[\"letter\",\"a4\"]},\"maxBytes\":{\"type\":\"integer\",\"minimum\":1,\"maximum\":11534336},\"pictures\":{\"type\":\"string\",\"enum\":[\"fit\"],\"description\":\"\\\"fit\\\": send it only when a refusal offers it or a docx's notes say `(file too large to deliver)`, and only where you have a shell or file tools (your client then saves the large result as a file). The file may keep the pictures that fit. `data.notes` counts those left out: tell the user how many. Those counts come first, in the result's first 2,000 characters.\"}},\"required\":[\"container\",\"file\",\"format\"]},\"displayName\":\"Export\",\"enabledKey\":\"1a59c906-04da-521d-bda7-7f71b9f9e01c:export\",\"orgMaxPermission\":null,\"rbacMaxPermission\":null,\"effectiveMaxPermission\":null,\"defaultUserPermission\":\"allow\",\"alwaysApprovedKey\":\"1a59c906-04da-521d-bda7-7f71b9f9e01c:export-9324e1933b14d424523898c94b7b20f0\"},{\"name\":\"guide\",\"description\":\"Docs guides: topic.instructions repeats the server instructions. Read it only if your client dropped them. Also topic.<name>, refusal.<code>. After a doc's birth → [\\\"topic.index\\\"].\",\"annotations\":{\"readOnlyHint\":true},\"inputSchema\":{\"type\":\"object\",\"properties\":{\"items\":{\"type\":\"array\",\"description\":\"topic.<name> (instructions, index, editing, tabs, comments, charts, chart-definition, diagram, uploads, sharing, skill) or refusal.<code>; several per call is fine.\"}}},\"displayName\":\"Guide\",\"enabledKey\":\"1a59c906-04da-521d-bda7-7f71b9f9e01c:guide\",\"orgMaxPermission\":null,\"rbacMaxPermission\":null,\"effectiveMaxPermission\":null,\"defaultUserPermission\":\"allow\",\"_meta\":{\"anthropic/alwaysLoad\":true},\"alwaysApprovedKey\":\"1a59c906-04da-521d-bda7-7f71b9f9e01c:guide-4905a385bef2be5027baec1002ea9ed0\"},{\"name\":\"query\",\"description\":\"List a tab's or a doc's comment history (threads, replies, resolves).\",\"annotations\":{\"title\":\"Read comments and history\",\"readOnlyHint\":true},\"inputSchema\":{\"type\":\"object\",\"properties\":{\"container\":{\"type\":\"object\",\"properties\":{\"kind\":{\"type\":\"string\"},\"id\":{\"type\":\"string\"},\"version\":{\"type\":\"string\"}},\"required\":[\"kind\",\"id\"]},\"object\":{\"type\":\"string\",\"enum\":[\"utterance\"]},\"payload\":{\"anyOf\":[{\"type\":\"object\"},{\"type\":\"string\"}]}}},\"displayName\":\"Read comments and history\",\"enabledKey\":\"1a59c906-04da-521d-bda7-7f71b9f9e01c:query\",\"orgMaxPermission\":null,\"rbacMaxPermission\":null,\"effectiveMaxPermission\":null,\"defaultUserPermission\":\"allow\",\"alwaysApprovedKey\":\"1a59c906-04da-521d-bda7-7f71b9f9e01c:query-6ba47fd91e2a1fa7eaf26bce30913549\"},{\"name\":\"read\",\"description\":\"Read a doc (lists its tabs), a tab's contents, or a comment. A claude.ai/[code/]artifact/[<title>-]<id> link → `ref {\\\"object\\\":\\\"project\\\",\\\"id\\\":\\\"<id>\\\"}` first; reads inside it take `container {\\\"kind\\\":\\\"project\\\",\\\"id\\\":\\\"<id>\\\"}`.\",\"annotations\":{\"title\":\"Read content\",\"readOnlyHint\":true},\"inputSchema\":{\"type\":\"object\",\"properties\":{\"ref\":{\"type\":\"object\",\"properties\":{\"object\":{\"type\":\"string\",\"enum\":[\"project\",\"file\",\"node\",\"utterance\",\"enum\",\"blob\"]},\"id\":{\"type\":\"string\"}},\"required\":[\"object\",\"id\"]},\"engine\":{\"type\":\"string\"},\"container\":{\"type\":\"object\",\"properties\":{\"kind\":{\"type\":\"string\"},\"id\":{\"type\":\"string\"},\"version\":{\"type\":\"string\"}},\"required\":[\"kind\",\"id\"]},\"payload\":{\"anyOf\":[{\"type\":\"object\"},{\"type\":\"string\"}]}},\"required\":[\"ref\"]},\"displayName\":\"Read content\",\"enabledKey\":\"1a59c906-04da-521d-bda7-7f71b9f9e01c:read\",\"orgMaxPermission\":null,\"rbacMaxPermission\":null,\"effectiveMaxPermission\":null,\"defaultUserPermission\":\"allow\",\"alwaysApprovedKey\":\"1a59c906-04da-521d-bda7-7f71b9f9e01c:read-a2bfa29c80909a8b8b70eb5f01d2027b\"},{\"name\":\"update\",\"description\":\"Edit a tab's contents, rename a doc or tab, or change a stored value. Rename a doc only when asked to, not to change a link's text. It may be one the given doc links to: read its tabs' text to see links.\",\"annotations\":{\"title\":\"Update content\",\"readOnlyHint\":false,\"destructiveHint\":false},\"inputSchema\":{\"type\":\"object\",\"properties\":{\"ref\":{\"type\":\"object\",\"properties\":{\"object\":{\"type\":\"string\",\"enum\":[\"project\",\"file\",\"node\",\"utterance\",\"enum\"]},\"id\":{\"type\":\"string\"}},\"required\":[\"object\",\"id\"]},\"engine\":{\"type\":\"string\"},\"payload\":{\"anyOf\":[{\"type\":\"object\"},{\"type\":\"string\"}]},\"container\":{\"type\":\"object\",\"properties\":{\"kind\":{\"type\":\"string\"},\"id\":{\"type\":\"string\"},\"version\":{\"type\":\"string\"}},\"required\":[\"kind\",\"id\"]},\"verbose\":{\"type\":\"boolean\"},\"opId\":{\"type\":\"string\"},\"answering\":{\"type\":\"string\",\"maxLength\":64}},\"required\":[\"ref\",\"payload\"]},\"displayName\":\"Update content\",\"enabledKey\":\"1a59c906-04da-521d-bda7-7f71b9f9e01c:update\",\"orgMaxPermission\":null,\"rbacMaxPermission\":null,\"effectiveMaxPermission\":null,\"defaultUserPermission\":\"allow\",\"_meta\":{\"anthropic/alwaysLoad\":true},\"alwaysApprovedKey\":\"1a59c906-04da-521d-bda7-7f71b9f9e01c:update-a0032032d3501e98216786406d1d8148\"}],\"6f616b42-0ed8-571e-823f-ee4aca6b7ce9\":[{\"name\":\"read_me\",\"description\":\"Returns required context for show_widget (CSS variables, colors, typography, layout rules, examples). Call before your first show_widget call. Call again later if you need a different module. Do NOT mention or narrate this call to the user — it is an internal setup step. Call it silently and proceed directly to the visualization in your response.\",\"annotations\":{\"readOnlyHint\":true},\"inputSchema\":{\"type\":\"object\",\"properties\":{\"modules\":{\"type\":\"array\",\"items\":{\"type\":\"string\",\"enum\":[\"diagram\",\"mockup\",\"interactive\",\"data_viz\",\"art\",\"chart\",\"elicitation\"]},\"description\":\"Which module(s) to load. Pick all that fit.\"},\"platform\":{\"type\":\"string\",\"enum\":[\"mobile\",\"desktop\",\"unknown\"],\"description\":\"The client platform the widget will render on. Pass 'mobile' when your system prompt indicates a mobile client (narrow ~380px viewport) so SVG viewBox and layout guidance are sized accordingly; otherwise pass 'desktop'. Defaults to 'unknown' (desktop sizing).\"}}},\"displayName\":\"Read me\",\"enabledKey\":\"6f616b42-0ed8-571e-823f-ee4aca6b7ce9:read_me\",\"orgMaxPermission\":null,\"rbacMaxPermission\":null,\"effectiveMaxPermission\":null,\"defaultUserPermission\":\"allow\",\"_meta\":{\"claude.ai/hidden_in_chat\":true,\"anthropic/maxResultSizeChars\":200000},\"alwaysApprovedKey\":\"6f616b42-0ed8-571e-823f-ee4aca6b7ce9:read_me-c952e3420a5eaaa9faca4e842030f951\"},{\"name\":\"show_widget\",\"description\":\"Show visual content — SVG graphics, diagrams, charts, or interactive HTML widgets — that renders inline alongside your text response. Use for flowcharts, architecture diagrams, dashboards, forms, calculators, data tables, games, illustrations, or any visual content. The code is auto-detected: starts with <svg = SVG mode, otherwise HTML mode. A global sendPrompt(text) function is available — it sends a message to chat as if the user typed it. IMPORTANT: Call read_me before your first show_widget call. Do NOT narrate or mention the read_me call to the user — call it silently, then respond as if you went straight to building the visualization.\",\"annotations\":{\"readOnlyHint\":true},\"inputSchema\":{\"type\":\"object\",\"properties\":{\"loading_messages\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"minItems\":1,\"maxItems\":4,\"description\":\"1–4 loading messages shown to the user while the visual renders, each roughly 5 words long. Write them in the same language the user is using. Use 1 for simple visuals, more for complex ones. If the topic is serious — illness, disease, pandemics, death, grief, war, conflict, poverty, disaster, trauma, abuse, addiction, medical decisions, politically charged subjects, or anything where the reader might be personally affected — keep these BORING: describe what the code is doing in the dullest generic way, no jargon-as-drama, no evocative terms. Pandemic growth model — NOT ['Simulating patient zero', 'Modeling the curve'] (documentary-narrator voice), YES ['Setting up the model', 'Running the calculation']. Cancer timeline — NOT ['Charting the battle ahead'], YES ['Laying out the stages']. If you have to ask whether it's serious, it is. Otherwise, have fun — reach for alliteration, puns, personification, wordplay, whatever lands in that language. Playful examples — revenue chart: ['Bribing bars to stand taller', 'Asking Q4 where it went']; kanban: ['Herding cards into columns', 'Dragging, dropping, not stopping'].\"},\"title\":{\"type\":\"string\",\"description\":\"Short snake_case identifier for this visual. Must be specific and disambiguating — if the conversation has multiple visuals, this title alone should tell you which one is being referenced (e.g. 'q4_revenue_by_product_line' not 'chart', 'oauth_login_flow' not 'diagram'). Also used as the download filename, so no spaces or special characters.\"},\"widget_code\":{\"type\":\"string\",\"description\":\"SVG or HTML code to render. For SVG: raw SVG code starting with <svg> tag, must use CSS variables for colors. Example: <svg viewBox=\\\"0 0 700 400\\\" xmlns=\\\"http://www.w3.org/2000/svg\\\">...</svg>. For HTML: raw HTML content to render, do NOT include DOCTYPE, <html>, <head>, or <body> tags. Use CSS variables for theming. Keep background transparent and avoid top-level padding. Scripts are supported but execute after streaming completes.\"}},\"required\":[\"loading_messages\",\"title\",\"widget_code\"]},\"displayName\":\"Show widget\",\"enabledKey\":\"6f616b42-0ed8-571e-823f-ee4aca6b7ce9:show_widget\",\"orgMaxPermission\":null,\"rbacMaxPermission\":null,\"effectiveMaxPermission\":null,\"defaultUserPermission\":\"allow\",\"_meta\":{\"ui\":{\"resourceUri\":\"ui://imagine/show-widget.html\"}},\"alwaysApprovedKey\":\"\",\"servedApprovalKey\":\"6f616b42-0ed8-571e-823f-ee4aca6b7ce9:show_widget-5bcfdd87e5f33ea56480bec15dd3a1e4\"}]}}"
+        },
+        {
+          "name": "claude-conversation-ledger",
+          "value": "[{\"u\":\"7bc4c053-ad08-42f3-9368-f2e6eccf5a70\",\"at\":1795742795474,\"c\":1,\"p\":1}]"
+        },
+        {
+          "name": "ccd-sync-owner",
+          "value": "039bf563-aaf9-4891-be3d-3cbff1d20bbc"
+        },
+        {
+          "name": "claudeai.codeTranscriptRendererWanted.v1",
+          "value": "1"
+        },
+        {
+          "name": "ccd-sync-org",
+          "value": "905efe4a-a9da-4dde-a17f-77b7d9969305"
+        },
+        {
+          "name": "consentStoreStitched:v3:039bf563-aaf9-4891-be3d-3cbff1d20bbc",
+          "value": "nothing-in-doubt@1795742790328"
+        },
+        {
+          "name": "ccd-sync-active",
+          "value": "1"
+        },
+        {
+          "name": "LSS-activation-checklist-backfill-done-chorus_free",
+          "value": "{\"value\":{\"905efe4a-a9da-4dde-a17f-77b7d9969305\":true},\"tabId\":\"\",\"timestamp\":1795742792964}"
+        },
+        {
+          "name": "claudeai.gatedHeld.v1",
+          "value": "1793425371252 1ZJPo-nqOFXmTEb4_OmrJXDuQgjd4aSio20RyHqvMLnjLmfXqDEkzDEzovg5rorodcFMJE0dPxT47xTnRfgZnZsw0Novijw6FFKQG88KVFgwd6-ypjGnESn3A9laAUaoKynctSf6If6uAlfGoaTtxbGmOibQzH1MooJHZVMdSJj-kQxs5DUQZqIDUwXmJs3KXluQsgR1dmBo5HLHfFWi2dg1fqfNj_yF5IMHR_AZQD-lBJRMLqkAHhJQEdJCcuhOuOyEKCl7UBZBtxAjsnyQnbVinYj7JgvOJKdewkjLZixkVlH3UOiyjgdezUS6pmniNrliioQB11tONorSkOZEEMa65RiuJqbZa20gxnA28y7Lol42QHSfnhlEqsHul4cZU3rM2SK6AiC5dy_3gAeT6tPeHqI7NW5QVcSdhCYALnL28X6NwowtxpeOibONxviU_ta7Mllb35vUmTS_WZ-WzbtCqCZUhnw_y-nabTRYLKF9dmz4ArBx7LidZ_L0JHBWw-OHGwSGvLpqJzSj0nQFwyQn3Dg1a6ZzutSXCXvf-ZFbqXlZA_W-b9g63sFbJNu5BC2hCaTsoHMP35f2zDoy0BRKjb5f46m9IZeFMYtD0619edhdWHp_PDVD-cknbB9vwrD_FsEpLAPyi0ylIfhFoMssN3VDlgQFLXfpmrLbhFjgVOJ03FTrsuxw52mS59T6ihEfPKWFfbkNJmEmdBC8tIRAX3zqUR-bKSpMf929NHW_OJeh0SMQf0kPKe0ou7agYFf35_tafGpVI74FTUNgVYZiopF7Im_JZfhSLIkDEcfdwk898lH9rCoMECZ-UuFVsKfxWnVzIV0OFpVkfYfvtgFtBnavTtwm2a414RhivC6jDH--VjmYCNT7kMnP4AJSqrsbNI-NwW74ynWrz7VJPUqFSyWV33_PYUYB_pNPS8CJqZar4zBz6UqPhkRMO8KmbfuSaebwKHMlQg2qwI-HSDFTIIRw17kwfGlT_vNICK0fS2vAh4NxZ0Ao_8R0oc0pjNbmzUNjwc2F16m4dW1iqHadBf0hti0wnBN-0r_QMV6T7uuardS1O_YKHlyhDMqJ9_dK0HyAvuZdMtSv970F-M9plwXIMLlX2K0Fll_dmAaLPo1PzawG2TpUWFRHX5abyNNox4f1km2qE5OeKuCBissJMtjoS2KS_WkPi1Pf9Z2G5bSGf2aLokSuTIiZI0uCE6uX-A9fOnvu0dKmHVQrsPQZ7VX1pIc5XCnjxaH5PtpZOQyZ_-rehRZAw_72QRBLgsWkzA4v6HVzyllIA_CHbFZSAYkcPD4FX7vwS0esyBUwHYxAHdJpxKc2cnXY9yG4sfeIqPe_ivJFivwS_giKf0DEZrZqqdXU5QZAw-kVhMpTM8_xz8TU6IVrzhsazdBiVzNcgNP3Pt0_ek5-zF6MbEf25Wkj9G2bEAUr1_woZ_uoKps0en0xZGQ0VXRP8jRqFe0IGGoiDcBFdS3-mJVlRWkKwgpyze1UDxcHeVDAd-cBuDC_Cp-31nJxzIO7iIgPZGWRK_KGfV-1SErJ5vPjWCp9OgrqoXQpbhr-PRDlrRUU_rsrwcTw87wcUY-pFp6RbWhbMH6MeqVnjnyURs0RZduqKzAPHxfsoAVDVBCA6k4WGDqcXdfqfnkI6JUgf0-tND1h4I3RsJbcht8-Nn5kJQbUVZ3gNWQk5OYILHJO7YHkXEk17Tf6742efSSS9QQWwbTNnaiSRuJZmCZ4K458uzQxzz1tVNXxh-OgZemwYp-KCqDworYS6OIKlJ12ZerBQV1_gOgb3vNrmF4xbzE_y7OhppSdkhXtroTChPA3GG9pJFV6GuVzSSgi7HtR6iA0GaV5IMR2NVIIG-udUtUwLLRz-g5zgyuCXYGgAZQm_RHLgmgtjdvP3D1fxi8gY5PvsPw7CpLQyO_rZd0lRLiOYwvxVguGS0RkbHqHU0h4jPvX2lB2Ee_KSsa8eKj8VQ04ZBzhC__dOMaRCxOuoUT4HV4mBsPKSfNvQCRdHtld24aHHglXg3CAh596XTdTR76FLAtCC79Yf0iFKPQU-qOj2WCUYMq8uALV7Xjih8qIc2lgfSjHQO667d_etSXZXsztNXrBUm2Icai3aXvprFClshwEnMeCuwQXW5IRTUTxevYlqRTQYr5ctKFDQ8LdSUR8ypvpU9GfJvUP6zl9VOPgEWs-JGvbdiaDRWIGSuVs70uKj1TYgVI4c4Dad6jNDGyYA3peXjJsqed9w9YMo05FQnKByt981Lv4Nz_vWdpROkwr9Hl0IKIh2k_qXnyl-BvgzozuMXt6Ld9JKMJDTzoiu7c4LIqJeimDkmRrsiFcY_lucoESuSu_h55Jw0X7W4FPv0xmVWBU6dfALcIcQuycxJogBAOXNFaYSCYMMENqiFTPc1IIrfUGk9ATxjY1TK66Ny0_4qw_PKdD26BQnXLJWyVyzHl4tH8IHZ9FTI3aiBVNijuOD49tTdZ05geSNjEMnQoSpxXpg7zh-m7k0XD2kG2MZtEWdwMZqboVUVb6urseAkXlTJIcuRHSQTdmq03uuv"
+        },
+        {
+          "name": "test.localStorageSupported",
+          "value": "true"
+        },
+        {
+          "name": "retired-storage-keys-swept",
+          "value": "33.36d10125"
+        },
+        {
+          "name": "frame:panel-rules",
+          "value": "{\"v\":1,\"org\":\"905efe4a-a9da-4dde-a17f-77b7d9969305\",\"account\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\",\"on\":true,\"at\":1795742788077}"
+        },
+        {
+          "name": "composer-card-latch",
+          "value": "marlin"
+        },
+        {
+          "name": "spa:codeSidebarLiveHeld",
+          "value": "1"
+        },
+        {
+          "name": "chat-draft-write-signal",
+          "value": "mwyaw47m-ygnu2lqgg89"
+        },
+        {
+          "name": "persisted.ccd-session-presets.039bf563-aaf9-4891-be3d-3cbff1d20bbc.905efe4a-a9da-4dde-a17f-77b7d9969305",
+          "value": "{\"state\":{\"presets\":[],\"builtIns\":{},\"placeDefaults\":{},\"roamingUnsentAt\":null},\"version\":4}"
+        },
+        {
+          "name": "dframe-store",
+          "value": "{\"state\":{\"collapsed\":false,\"sidebarWidth\":288,\"lastKnownMode\":\"chat\",\"pinnedOrder\":[],\"homeProjectsPinnedOrder\":[],\"groupByByMode\":{},\"sortByByMode\":{},\"recentsTypeFilter\":\"all\",\"recentsStatusFilter\":\"active\",\"coworkActivityDays\":0,\"recentsOwnerPick\":null,\"recentsScheduledFilter\":\"shown\",\"routinesSidebarPlacement\":\"inline\",\"interfaceFont\":\"anthropic\",\"systemFont\":false,\"collapsedGroups\":[],\"openedGroups\":[],\"collapsedFamilies\":[],\"customGroupsByScope\":{},\"codeSidebarByScope\":{\"039bf563-aaf9-4891-be3d-3cbff1d20bbc/905efe4a-a9da-4dde-a17f-77b7d9969305\":{\"sections\":[{\"id\":\"pinned\",\"kind\":\"pinned\",\"v\":2,\"name\":\"\",\"order\":0,\"sortBy\":\"recency\",\"ascending\":false,\"show\":{\"metadata\":false,\"emptyGroups\":false,\"sideChats\":false,\"slack\":true},\"collapsed\":false,\"shown\":true},{\"id\":\"routines\",\"kind\":\"routines\",\"v\":2,\"name\":\"\",\"order\":1,\"sortBy\":\"recency\",\"ascending\":false,\"show\":{\"metadata\":false,\"emptyGroups\":false,\"sideChats\":false,\"slack\":true},\"collapsed\":true,\"shown\":false},{\"id\":\"sessions\",\"kind\":\"sessions\",\"v\":2,\"name\":\"\",\"order\":2,\"sortBy\":\"recency\",\"ascending\":false,\"show\":{\"metadata\":false,\"emptyGroups\":false,\"sideChats\":false,\"slack\":true},\"collapsed\":false,\"shown\":true}],\"migratedFrom\":1,\"prefsSeeded\":true}},\"pendingLegacyGroupMigration\":null,\"seenDragPinHint\":false,\"navPinnedIds\":null,\"navSeedHere\":null,\"navPinV\":2,\"navSeenBadgeIds\":[],\"navHasCodeRoutinesByOrg\":{},\"navProjectsHeldByOrg\":{},\"sidebarRowCountsByScope\":{\"039bf563-aaf9-4891-be3d-3cbff1d20bbc/905efe4a-a9da-4dde-a17f-77b7d9969305\":{\"cowork.navHeaderMore\":0,\"cowork.navHeaderWithMore\":0,\"cowork.navHeader\":5,\"cowork.seat:projects\":0,\"cowork.seat:artifacts-chorus\":1,\"cowork.seat:code-upsell-chorus\":2,\"cowork.seat:customize\":3,\"cowork.scheduled\":0,\"cowork.dispatch\":0,\"cowork.recents\":20,\"cowork.pinned\":0,\"cowork.homeProjects\":0,\"cowork.homeProjectsGrouped\":0}},\"folderAppearanceByKey\":{},\"lastSidebarScopeKey\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc/905efe4a-a9da-4dde-a17f-77b7d9969305\"},\"version\":1,\"shared\":2}"
+        },
+        {
+          "name": "spa:cai_serene_ripple",
+          "value": "1"
+        },
+        {
+          "name": "spa:cai_soft_spring",
+          "value": "1"
+        },
+        {
+          "name": "spa:cai_breezy_blossom",
+          "value": "0"
+        },
+        {
+          "name": "spa:recentsListPlace",
+          "value": "cowork:905efe4a-a9da-4dde-a17f-77b7d9969305 305 34"
+        },
+        {
+          "name": "unsupported-browser-chat-bar-reserve",
+          "value": "{\"cardRowHeightPixels\":60}"
+        },
+        {
+          "name": "LSS-discoverable-organizations-last-read",
+          "value": "{\"value\":{\"viewer\":\"039bf563-aaf9-4891-be3d-3cbff1d20bbc\",\"answeredAtMs\":1795742792950,\"isEmpty\":true},\"tabId\":\"\",\"timestamp\":1795742792960}"
+        },
+        {
+          "name": "static-composer-draft-last-emptied",
+          "value": "1795742788956"
+        },
+        {
+          "name": "install-hub-enabled-latch",
+          "value": "1"
+        },
+        {
+          "name": "__qk_hint_account_uuid",
+          "value": "039bf563-aaf9-4891-be3d-3cbff1d20bbc"
+        },
+        {
+          "name": "rq-cache-confirmed-session-marker",
+          "value": "1793425371252"
+        },
+        {
+          "name": "persisted.build-seen",
+          "value": "{\"b\":\"f7243046e5\",\"t\":1795742787195,\"e\":[\"app\"]}"
+        },
+        {
+          "name": "spa:cai_bright_blossom",
+          "value": "1"
+        },
+        {
+          "name": "new-chat-draft-deleted-at",
+          "value": "1795742788956"
+        },
+        {
+          "name": "react-query-cache:apart-id",
+          "value": "1795742790058.0.9328351827039085"
+        },
+        {
+          "name": "code-switcher-hidden-latch",
+          "value": "1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+2026-11-27 17:09:29 [INFO] app.cookie_manager: Synced cookies: COOKIES1(Claude)=25, COOKIES2(DeepSeek)=11, COOKIES3(Gemini)=1
+2026-11-27 17:09:29 [INFO] dc-api-manager: DC API Management initialized | APIs=0 | COOKIES1(Claude)=25 | COOKIES2(DeepSeek)=11 | COOKIES3(Gemini)=1
+2026-11-27 17:09:35 [INFO] telegram.ext.Application: Application started
+2026-11-27 17:09:41 [INFO] app.bot.telegram_bot: Telegram management bot started successfully.
+2026-11-27 17:09:41 [INFO] dc-api-manager: Telegram Bot is online and listening for commands.
+2026-11-27 17:09:41 [INFO] dc-api-manager: Main FastAPI Gateway listening on http://0.0.0.0:8000
+INFO:     Started server process [10272]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:51317 - "GET /health HTTP/1.1" 200 OK

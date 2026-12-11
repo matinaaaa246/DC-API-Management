@@ -1,0 +1,84 @@
+{
+  "cookies": [
+    {
+      "name": ".thumbcache_6b2e5483f9d858d7c661c5e276b6a6ae",
+      "value": "Qx97HH/Ra16MPeNwd2uUAW3IuL5dra8EmUxQYvDHBsiJWy+wtKDekvjhVsOjzxeVQzMKAKAszx3vXD3l60fREQ%3D%3D",
+      "domain": "chat.deepseek.com",
+      "path": "/",
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax",
+      "expires": 1830301600.329
+    },
+    {
+      "name": "CF_VERIFIED_DEVICE_4eb54fa325561ab777c5fed5c95c5beb2920a64d6188eec18380d1c8f69c1f01",
+      "value": "1780240300",
+      "domain": ".cloudflare.com",
+      "path": "/",
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax",
+      "expires": 1814800336.534
+    },
+    {
+      "name": "CF_VERIFIED_DEVICE_e94c53afa02378d37cb59c7342e0e8f0aea7e080ce9cd819121f1393ab108f50",
+      "value": "1780238199",
+      "domain": ".cloudflare.com",
+      "path": "/",
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax",
+      "expires": 1814798235.338
+    },
+    {
+      "name": "CF_VERIFIED_DEVICE_ea00bc4cebc624f942510938078310e4ea0732aff7a70dd3923b2990ce45fd78",
+      "value": "1780239547",
+      "domain": ".cloudflare.com",
+      "path": "/",
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax",
+      "expires": 1814799583.701
+    },
+    {
+      "name": "aws-waf-token",
+      "value": "6f81a76c-f785-4a94-bb58-7de2959e0c6f:HQoAtzlqDlolEwAA:sz6DXsQm/9Pkgd2hHKhYNVk5Ni3KeTuj0pKE3MPvj9OiGjQAB4JXcCrV4oCyYtVPUA8GdH3dxNcvJrqbrS6VBzqeAZ9tDuKLZJ4jyoj0OU1yvFldDTSwfcnAUdqWpW7OgdpvtoH/eIXqOKM/+ThPBqzrewx4CEMESAAAqHdecQTaAv6UQ9ScdgIHF1lCoAI76prap4vaPjCXcU29/if/vb7XRUjCreOxxK/eshYJWG7qx7SMltSetZ2rHLd4FE1OMKpquH5mdxenb6wzyjYUB11pCEreh5Bfn927IvRM5Yj3JRX5CSCJ/GDHkCoNYjUyZ3Ils3xQzdTMWmjyXx7vy4ohRGwf5/2pqeMqVQOySXKmjgmGC1rQXIzo6y361IXtHXaKad4spdQQPVCEFHE=",
+      "domain": ".chat.deepseek.com",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax",
+      "expires": 1796084315.0
+    },
+    {
+      "name": "ds_cookie_preference",
+      "value": "%257B%2522level%2522%253A%2522all%2522%257D",
+      "domain": ".deepseek.com",
+      "path": "/",
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax",
+      "expires": 1817908517.0
+    },
+    {
+      "name": "ds_session_id",
+      "value": "d16849ea75234fd3a62f335412ffd6ca",
+      "domain": "chat.deepseek.com",
+      "path": "/",
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "smidV2",
+      "value": "20260810180321a912433a221601625c4d1dc4da307329004e5cd7adfac5ac0",
+      "domain": "chat.deepseek.com",
+      "path": "/",
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax",
+      "expires": 1820932401.806
+    }
+  ],
+  "origins": []
+}
